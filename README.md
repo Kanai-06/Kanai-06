@@ -2,8 +2,6 @@
 
 ### Computer-Science student at Sorbonne University
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Kanai-06&label=Profile views&color=0e75b6&style=flat" alt="Kanai-06" /> </p>
-
 - ⚡ Fun fact : **I managed to break my arch linux install so now I work on fedora**
 
 <h3 align="left">Connect with me:</h3>
