@@ -2,7 +2,7 @@
 
 ### Computer-Science student at Sorbonne University
 
-- ⚡ Fun fact : **I managed to break my arch linux install so now I work on fedora**
+- ⚡ Fun fact : **I managed to break my arch linux install so bad that I switched to fedora**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
